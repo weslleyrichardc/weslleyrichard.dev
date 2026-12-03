@@ -8,7 +8,7 @@ export const siteConfig: SiteConfig = {
 	title: 'Weslley Richard',
 	// Meta property used as the default description meta property
 	description:
-		'Backend Software Engineer focused on PHP, Laravel, Symfony, AWS and Docker. Based in Tbilisi, Georgia.',
+		'Backend Software Engineer focused on PHP, Laravel, Symfony, AWS and Docker, with shipped browser-AI features. Based in Praia Grande, São Paulo, Brazil.',
 	// Alt text for the social card image (og:image:alt / twitter:image:alt)
 	socialImageAlt:
 		'Weslley Richard — backend engineer. Distributed systems in PHP with Symfony, Laravel, AWS, Kafka and Docker',
