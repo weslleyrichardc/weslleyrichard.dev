@@ -46,7 +46,12 @@ const socialImageURL = new URL(ogImage ? ogImage : '/social-card.png', Astro.url
 		jobTitle: 'Backend Software Engineer',
 		url: new URL('/', Astro.site).href,
 		email: siteConfig.socialLinks.email.replace('mailto:', ''),
-		address: { '@type': 'PostalAddress', addressLocality: 'Tbilisi', addressCountry: 'GE' },
+		address: {
+			'@type': 'PostalAddress',
+			addressLocality: 'Praia Grande',
+			addressRegion: 'SP',
+			addressCountry: 'BR'
+		},
 		sameAs: [siteConfig.socialLinks.linkedin, siteConfig.socialLinks.github]
 	})}
 />
